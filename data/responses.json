@@ -1,0 +1,42 @@
+[
+  {
+    "keywords": ["admission", "apply", "application", "enroll", "enrollment", "joining", "join"],
+    "reply": "📋 **Admission Information**\n\nTo apply, visit our official admissions portal. You will need:\n- SSC / HSC or equivalent certificates\n- National ID / Birth Certificate\n- Passport-size photographs\n- Application fee payment receipt\n\nAdmissions are typically open in January and July each year. Would you like to know about specific programs?"
+  },
+  {
+    "keywords": ["course", "courses", "subject", "subjects", "program", "programmes", "curriculum"],
+    "reply": "📚 **Available Courses**\n\nWe offer undergraduate and postgraduate programs in:\n- Computer Science & Engineering (CSE)\n- Business Administration (BBA / MBA)\n- English Language & Literature\n- Law & Justice\n- Pharmacy\n- Architecture\n\nType a department name to learn more about its specific courses!"
+  },
+  {
+    "keywords": ["department", "departments", "faculty", "faculties", "school"],
+    "reply": "🏫 **Departments**\n\nOur university has the following departments:\n1. Faculty of Science & Engineering\n2. Faculty of Business Studies\n3. Faculty of Arts & Humanities\n4. Faculty of Law\n5. Faculty of Pharmacy\n6. Faculty of Architecture\n\nEach faculty has dedicated labs, research centers, and experienced faculty members."
+  },
+  {
+    "keywords": ["contact", "phone", "email", "address", "location", "office", "helpline"],
+    "reply": "📞 **Contact Us**\n\n- 📍 Address: Ashkona, Dakshinkhan, Dhaka-1230, Bangladesh\n- 📧 Email: info@nub.ac.bd\n- ☎️ Phone: +880-2-9821493\n- 🌐 Website: nub.ac.bd\n- 🕐 Office Hours: Sunday–Thursday, 9:00 AM – 5:00 PM"
+  },
+  {
+    "keywords": ["fee", "fees", "tuition", "cost", "payment", "price", "charge", "scholarship"],
+    "reply": "💰 **Fee Structure**\n\nTuition fees vary by program:\n- CSE: BDT 6,000/credit\n- BBA: BDT 5,500/credit\n- Arts: BDT 4,500/credit\n\n🎓 **Scholarships Available:**\n- Merit-based (up to 100% waiver)\n- Need-based financial aid\n- Sports & cultural quota\n\nContact the finance office for exact fee details."
+  },
+  {
+    "keywords": ["result", "results", "grade", "grades", "cgpa", "gpa", "transcript", "marksheet"],
+    "reply": "📊 **Academic Results**\n\nYou can check your results through:\n1. Student portal: portal.nub.ac.bd\n2. SMS service: Send your student ID to 16XXX\n3. Visit the Registrar's Office in person\n\nFor transcript requests, apply at least 5 working days in advance."
+  },
+  {
+    "keywords": ["library", "books", "resources", "reading", "research"],
+    "reply": "📖 **Library Services**\n\nOur central library offers:\n- 50,000+ physical books\n- Access to IEEE, Springer, JSTOR databases\n- 24/7 digital resource portal\n- Silent study rooms & group discussion zones\n- Book borrowing: up to 3 books for 14 days\n\nLibrary hours: 8 AM – 9 PM (Sunday–Thursday)"
+  },
+  {
+    "keywords": ["hostel", "dormitory", "accommodation", "residence", "hall", "stay"],
+    "reply": "🏠 **Hostel & Accommodation**\n\nWe provide separate hostels for male and female students:\n- Capacity: 500+ students\n- Amenities: Wi-Fi, canteen, laundry, reading room\n- Monthly fee: BDT 3,500 – BDT 6,000 (room type dependent)\n\nApply through the student portal during admission. Seats are limited — apply early!"
+  },
+  {
+    "keywords": ["hello", "hi", "hey", "good morning", "good afternoon", "good evening", "salaam", "assalamu"],
+    "reply": "👋 Hello! Welcome to the **NUB Assistant**. I'm here to help you with:\n\n- Admission & enrollment\n- Courses & departments\n- Fees & scholarships\n- Results & transcripts\n- Library & hostels\n- Contact information\n\nWhat would you like to know?"
+  },
+  {
+    "keywords": ["thank", "thanks", "thank you", "appreciated", "helpful"],
+    "reply": "😊 You're welcome! I'm always here to help. If you have any more questions about the university, feel free to ask!"
+  }
+]
